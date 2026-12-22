@@ -1,21 +1,21 @@
 class Cartoline < Formula
-  desc "The cartoline command: clap commands, output and exit codes."
+  desc "A codebase map that reduces how deep you have to read to understand a system."
   homepage "https://github.com/ax3cubed/cartoline"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.0/cartoline-cli-aarch64-apple-darwin.tar.gz"
+      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.1/cartoline-cli-aarch64-apple-darwin.tar.gz"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.0/cartoline-cli-x86_64-apple-darwin.tar.gz"
+      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.1/cartoline-cli-x86_64-apple-darwin.tar.gz"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.0/cartoline-cli-aarch64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.1/cartoline-cli-aarch64-unknown-linux-gnu.tar.gz"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.0/cartoline-cli-x86_64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/ax3cubed/cartoline/releases/download/v0.3.1/cartoline-cli-x86_64-unknown-linux-gnu.tar.gz"
     end
   end
   license "MIT"
